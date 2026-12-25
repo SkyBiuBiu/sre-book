@@ -1,5 +1,5 @@
 site_name: SRE Book
-site_description: SRE 知识库 —— Runbook、故障复盘、SOP、架构与值班手册
+site_description: SRE 知识库 —— 按技术域组织的 Runbook、故障复盘、SOP、架构与课程
 site_url: https://skybiubiu.github.io/sre-book/
 repo_url: https://github.com/SkyBiuBiu/sre-book
 repo_name: SkyBiuBiu/sre-book
@@ -56,15 +56,20 @@ markdown_extensions:
 
 nav:
   - 首页: index.md
-  - Runbook:
-      - 概览: runbook/index.md
-      - 示例：磁盘使用率告警: runbook/example-disk-alert.md
-  - 故障复盘:
-      - 概览: postmortem/index.md
-      - 复盘模板: postmortem/template.md
-  - SOP:
-      - 概览: sop/index.md
-      - SOP 模板: sop/template.md
-  - 架构: architecture/index.md
+  - 技术域:
+      - 总览: domains/index.md
+      - 云计算与云迁移: domains/cloud/index.md
+      - 数据库: domains/database/index.md
+      - 中间件: domains/middleware/index.md
+      - 操作系统与网络: domains/os-network/index.md
+      - 可观测性: domains/observability/index.md
+      - 安全与合规: domains/security/index.md
+      - AI 平台与 Agent: domains/ai-platform/index.md
+  - 运维机制:
+      - 总览: operations/index.md
+      - 值班与交接: operations/oncall.md
+      - 故障响应与复盘流程: operations/incident-process.md
+      - 变更与发布管理: operations/change-management.md
+  - 架构与方案: architecture/index.md
   - 命令速查: cheatsheet/index.md
   - 课程与实验: courses/index.md

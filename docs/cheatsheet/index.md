@@ -1,36 +1,17 @@
 # 命令速查
 
-原则：**每条命令都写清参数作用**，避免半截命令在生产环境被误用。
+跨领域高频命令集合。每条命令给出**确切命令 + 参数作用**，禁止只贴半截命令。
 
-## Linux
+## 规划分组
 
-```bash
-# 按内存占用排序前 10 个进程
-ps aux --sort=-%mem | head -11
+| 分组 | 内容 |
+|---|---|
+| Linux | 进程、内存、磁盘、IO、systemd |
+| 网络 | 连通性、端口、DNS、TLS、抓包 |
+| Kubernetes | Pod/Event/日志、发布与回滚、资源排障 |
+| 数据库 | 连接、慢查询、复制状态、备份校验 |
+| 云 CLI | 资源查询、标签、切流与回滚相关命令 |
 
-# 查看监听端口及对应进程（-t TCP，-u UDP，-l 仅监听，-n 不解析域名，-p 显示 PID）
-ss -tulnp
+## 约定
 
-# 实时查看磁盘 IO（1 表示每 1 秒刷新）
-iostat -xz 1
-```
-
-## Kubernetes
-
-```bash
-# 查看异常 Pod 及所在节点（-A 所有命名空间，^ 取反匹配 Running）
-kubectl get pod -A --field-selector=status.phase!=Running
-
-# 查看最近事件，按时间排序，便于定位调度与镜像问题
-kubectl get events -A --sort-by=.lastTimestamp | tail -30
-```
-
-## 云与网络
-
-```bash
-# 连续探测连通性，指定次数与间隔
-ping -c 5 -i 1 <目标主机>
-
-# 追踪到目标主机的路由跳数（-n 不做反向解析，速度更快）
-traceroute -n <目标主机>
-```
+组件专属命令放对应技术域的 `cheatsheet-*.md`，本页只保留跨组件通用命令。
