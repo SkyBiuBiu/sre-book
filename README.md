@@ -8,7 +8,7 @@
 - 本地预览：
 
 ```bash
-pip install mkdocs-material
+pip install -r requirements.txt
 mkdocs serve
 ```
 
