@@ -1,0 +1,70 @@
+site_name: SRE Book
+site_description: SRE 知识库 —— Runbook、故障复盘、SOP、架构与值班手册
+site_url: https://skybiubiu.github.io/sre-book/
+repo_url: https://github.com/SkyBiuBiu/sre-book
+repo_name: SkyBiuBiu/sre-book
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - content.code.copy
+    - content.toc.link
+    - search.highlight
+    - search.suggest
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - 首页: index.md
+  - Runbook:
+      - 概览: runbook/index.md
+      - 示例：磁盘使用率告警: runbook/example-disk-alert.md
+  - 故障复盘:
+      - 概览: postmortem/index.md
+      - 复盘模板: postmortem/template.md
+  - SOP:
+      - 概览: sop/index.md
+      - SOP 模板: sop/template.md
+  - 架构: architecture/index.md
+  - 命令速查: cheatsheet/index.md
+  - 课程与实验: courses/index.md
