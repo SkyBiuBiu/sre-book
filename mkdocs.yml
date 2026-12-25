@@ -8,8 +8,8 @@ edit_uri: edit/main/docs/
 theme:
   name: material
   features:
-    - navigation.tabs
     - navigation.sections
+    - navigation.path
     - navigation.top
     - navigation.indexes
     - content.code.copy
@@ -64,16 +64,18 @@ nav:
       - 值班与交接: operations/oncall.md
       - 故障响应与复盘流程: operations/incident-process.md
       - 变更与发布管理: operations/change-management.md
-  - 架构与方案: architecture/index.md
-  - 命令速查: cheatsheet/index.md
-  - 课程与实验: courses/index.md
-  - 书籍 · Kubernetes in Action 2e:
+  - 架构与资料:
+      - 架构与方案: architecture/index.md
+      - 命令速查: cheatsheet/index.md
+      - 课程与实验: courses/index.md
+  - 书籍 · K8s in Action 2e:
       - 前言: books/k8s-in-action-2e/index.md
-      - 致谢: books/k8s-in-action-2e/01-acknowledgments.md
-      - 关于本书: books/k8s-in-action-2e/02-about-this-book.md
-      - 作者简介: books/k8s-in-action-2e/03-about-the-authors.md
-      - 封面插图说明: books/k8s-in-action-2e/04-about-the-cover-illustration.md
-      - 术语表: books/k8s-in-action-2e/05-glossary.md
+      - 前言与附录:
+          - 致谢: books/k8s-in-action-2e/01-acknowledgments.md
+          - 关于本书: books/k8s-in-action-2e/02-about-this-book.md
+          - 作者简介: books/k8s-in-action-2e/03-about-the-authors.md
+          - 封面插图说明: books/k8s-in-action-2e/04-about-the-cover-illustration.md
+          - 术语表: books/k8s-in-action-2e/05-glossary.md
       - 第一部分 入门:
           - 概览: books/k8s-in-action-2e/part1-getting-started/index.md
           - 第 1 章 初识 Kubernetes: books/k8s-in-action-2e/part1-getting-started/ch01-introducing-kubernetes.md
