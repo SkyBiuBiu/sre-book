@@ -5,6 +5,13 @@
 !!! info "归档原则"
     一篇具体文档只归入一个技术域，用 frontmatter 的 `type` 标注文档类型（runbook / postmortem / sop / architecture / cheatsheet / course）。跨领域的制度与流程放「运维机制」，避免同一内容多处重复。
 
+<div class="book-hero">
+  <div class="book-hero__meta">系统教材 · 18/18 章 · 204 张插图 · CC0-1.0</div>
+  <div class="book-hero__title">Kubernetes in Action, Second Edition</div>
+  <div class="book-hero__desc">Marko Lukša &amp; Kevin Conner 著，中文译本完整收录。从容器与 Pod 到 Service、Ingress、Deployment，按五部分 18 章系统阅读，可作为云计算与容器方向的配套教材。</div>
+  <a class="book-hero__cta" href="books/k8s-in-action-2e/">开始阅读</a>
+</div>
+
 ## 领域地图
 
 | 技术域 | 覆盖范围 | 入口 |

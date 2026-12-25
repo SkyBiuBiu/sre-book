@@ -1,0 +1,105 @@
+/* SRE Book — 阅读版视觉样式（固定浅色，适配纸质书插图） */
+
+:root {
+  --md-text-font: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Helvetica Neue", Arial, sans-serif;
+  --md-code-font: "JetBrains Mono", "Cascadia Mono", Consolas, "Courier New", monospace;
+}
+
+/* 正文宽度与行距：长章节阅读不铺满整屏 */
+.md-content__inner {
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* 标题层次更清晰 */
+.md-content__inner h1 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 1.2rem;
+}
+
+.md-content__inner h2 {
+  font-weight: 600;
+  margin-top: 2.4rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.md-content__inner h3 {
+  font-weight: 600;
+  margin-top: 1.8rem;
+}
+
+/* 插图卡片化：原书白底插图与浅色页面自然融合 */
+.md-content__inner img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.6rem 0 0.4rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px;
+}
+
+/* 表格与提示块圆角化 */
+.md-typeset table:not([class]) {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: 8px;
+}
+
+/* 代码区块 */
+.md-typeset pre {
+  border-radius: 8px;
+}
+
+/* 首页书籍封面卡 */
+.book-hero {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 12px;
+  padding: 1.6rem 1.8rem;
+  margin: 1.2rem 0 2rem;
+  background-color: var(--md-default-bg-color);
+}
+
+.book-hero__meta {
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  color: var(--md-default-fg-color--light);
+  margin-bottom: 0.5rem;
+}
+
+.book-hero__title {
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin-bottom: 0.5rem;
+}
+
+.book-hero__desc {
+  font-size: 0.92rem;
+  color: var(--md-default-fg-color--light);
+  line-height: 1.7;
+  margin-bottom: 1.1rem;
+}
+
+.book-hero__cta {
+  display: inline-block;
+  padding: 0.45rem 1rem;
+  border-radius: 6px;
+  background-color: var(--md-typeset-a-color);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.book-hero__cta:hover {
+  opacity: 0.9;
+}
