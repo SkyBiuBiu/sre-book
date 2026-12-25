@@ -17,6 +17,10 @@
 
 具体文档按技术域归档，用 frontmatter `type` 标注类型；领域增减步骤见 `CONTRIBUTING.md`。
 
+## 书籍专题
+
+`docs/books/k8s-in-action-2e/` 收录《Kubernetes in Action, Second Edition》中文译本（18 章全、204 张图，原译本 CC0-1.0，译者 hezhengdong）。内容迁入自 [SkyBiuBiu/k8s-in-action-2e](https://github.com/SkyBiuBiu/k8s-in-action-2e)，保留原书章节体系与署名/授权文件 `LICENSE`；引擎由 Zensical 适配为 MkDocs Material。原译本站点仍独立运行，互不影响。
+
 ## 本地预览与构建
 
 ```bash

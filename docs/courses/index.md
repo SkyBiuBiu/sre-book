@@ -2,6 +2,9 @@
 
 面向内部培训与自学的讲义、实验手册与课后习题，实验一律在隔离环境进行。
 
+!!! tip "系统教材"
+    《Kubernetes in Action, Second Edition》中文译本（18 章全，CC0-1.0）已收录于 [书籍专栏](../books/k8s-in-action-2e/index.md)，可作为本栏目的系统参考读物。
+
 ## 规划分组
 
 | 方向 | 典型课程 |

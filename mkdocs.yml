@@ -42,6 +42,8 @@ markdown_extensions:
   - toc:
       permalink: true
   - pymdownx.details
+  - pymdownx.arithmatex:
+      generic: true
   - pymdownx.highlight:
       anchor_linenums: true
   - pymdownx.inlinehilite
@@ -73,3 +75,38 @@ nav:
   - 架构与方案: architecture/index.md
   - 命令速查: cheatsheet/index.md
   - 课程与实验: courses/index.md
+  - 书籍 · Kubernetes in Action 2e:
+      - 前言: books/k8s-in-action-2e/index.md
+      - 致谢: books/k8s-in-action-2e/01-acknowledgments.md
+      - 关于本书: books/k8s-in-action-2e/02-about-this-book.md
+      - 作者简介: books/k8s-in-action-2e/03-about-the-authors.md
+      - 封面插图说明: books/k8s-in-action-2e/04-about-the-cover-illustration.md
+      - 术语表: books/k8s-in-action-2e/05-glossary.md
+      - 第一部分 入门:
+          - 概览: books/k8s-in-action-2e/part1-getting-started/index.md
+          - 第 1 章 初识 Kubernetes: books/k8s-in-action-2e/part1-getting-started/ch01-introducing-kubernetes.md
+          - 第 2 章 理解容器与容器化应用: books/k8s-in-action-2e/part1-getting-started/ch02-containers.md
+          - 第 3 章 部署第一个应用: books/k8s-in-action-2e/part1-getting-started/ch03-first-app.md
+          - 第 4 章 API 和对象模型: books/k8s-in-action-2e/part1-getting-started/ch04-api-object-model.md
+      - 第二部分 运行应用:
+          - 概览: books/k8s-in-action-2e/part2-running-apps/index.md
+          - 第 5 章 使用 Pod 运行应用: books/k8s-in-action-2e/part2-running-apps/ch05-pods.md
+          - 第 6 章 Pod 生命周期与容器健康: books/k8s-in-action-2e/part2-running-apps/ch06-pod-lifecycle.md
+          - 第 7 章 命名空间与标签: books/k8s-in-action-2e/part2-running-apps/ch07-namespaces-labels.md
+      - 第三部分 配置与存储:
+          - 概览: books/k8s-in-action-2e/part3-config-storage/index.md
+          - 第 8 章 ConfigMap 与 Secret: books/k8s-in-action-2e/part3-config-storage/ch08-configmaps-secrets.md
+          - 第 9 章 卷、配置与元数据: books/k8s-in-action-2e/part3-config-storage/ch09-volumes.md
+          - 第 10 章 PersistentVolume: books/k8s-in-action-2e/part3-config-storage/ch10-persistentvolumes.md
+      - 第四部分 连接与暴露:
+          - 概览: books/k8s-in-action-2e/part4-connecting-exposing/index.md
+          - 第 11 章 Service: books/k8s-in-action-2e/part4-connecting-exposing/ch11-services.md
+          - 第 12 章 Ingress: books/k8s-in-action-2e/part4-connecting-exposing/ch12-ingress.md
+          - 第 13 章 Gateway API: books/k8s-in-action-2e/part4-connecting-exposing/ch13-gateway-api.md
+      - 第五部分 大规模管理:
+          - 概览: books/k8s-in-action-2e/part5-managing-at-scale/index.md
+          - 第 14 章 ReplicaSet: books/k8s-in-action-2e/part5-managing-at-scale/ch14-replicasets.md
+          - 第 15 章 Deployment: books/k8s-in-action-2e/part5-managing-at-scale/ch15-deployments.md
+          - 第 16 章 StatefulSet: books/k8s-in-action-2e/part5-managing-at-scale/ch16-statefulsets.md
+          - 第 17 章 DaemonSet: books/k8s-in-action-2e/part5-managing-at-scale/ch17-daemonsets.md
+          - 第 18 章 Job 与 CronJob: books/k8s-in-action-2e/part5-managing-at-scale/ch18-jobs-cronjobs.md

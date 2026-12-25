@@ -9,7 +9,7 @@
 
 | 技术域 | 覆盖范围 | 入口 |
 |---|---|---|
-| 云计算与云迁移 | 公有云、私有云（TCE）、容器平台、迁移与切换 | [进入](domains/cloud/index.md) |
+| 云计算与云迁移 | 公有云、私有云（TCE）、容器平台、迁移与切换 | [进入](domains/cloud/index.md) · [K8s 教材](books/k8s-in-action-2e/index.md) |
 | 数据库 | 关系型、分布式、OLAP、备份与数据迁移 | [进入](domains/database/index.md) |
 | 中间件 | 缓存、消息队列、网关、注册中心、搜索 | [进入](domains/middleware/index.md) |
 | 操作系统与网络 | Linux、TCP/DNS/TLS、负载均衡、存储 | [进入](domains/os-network/index.md) |
